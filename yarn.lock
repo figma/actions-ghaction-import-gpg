@@ -3278,7 +3278,7 @@ __metadata:
     eslint-plugin-jest: ^27.2.3
     eslint-plugin-prettier: ^5.0.0
     jest: ^29.6.4
-    openpgp: ^5.11.2
+    openpgp: ^5.11.3
     prettier: ^3.0.3
     ts-jest: ^29.1.1
     ts-node: ^10.9.1
@@ -4513,12 +4513,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"openpgp@npm:^5.11.2":
-  version: 5.11.2
-  resolution: "openpgp@npm:5.11.2"
+"openpgp@npm:^5.11.3":
+  version: 5.11.3
+  resolution: "openpgp@npm:5.11.3"
   dependencies:
     asn1.js: ^5.0.0
-  checksum: 1e7627e4dc89add906cb0c1060b50dfcee40817fd425a5077b7c1abe44f5176d2433d66f1dfca0ad04f3c69bb3714f1a3afca1c578f40c436941266feecfa679
+  checksum: 65d004fb8e19f653ba55f9b8ee2e57c125cd672d53b0b657d8d59b84acec22b06e25011433c75aa1045b322acdb4eb86b4808158471985067e56359fce72ea6f
   languageName: node
   linkType: hard
 
